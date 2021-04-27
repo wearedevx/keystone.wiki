@@ -3,7 +3,7 @@
 $ ks fetch
 ```
 
--> sync dossier .keystone
+sync .keystone folder
 
 ## Load keystone env, before start your program:
 ```
